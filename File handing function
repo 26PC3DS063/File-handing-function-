@@ -1,0 +1,9 @@
+#include<stdio.h>
+int main (){
+file*p;
+fp=fopen("sample.txt","w");
+fprintf(fp,"hellow lasya");
+fclose(fp);
+printf("file is created");
+return 0;
+}
